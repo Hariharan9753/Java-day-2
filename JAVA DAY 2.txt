@@ -1,0 +1,253 @@
+//JAVA DAY 2
+
+/*
+1) Check if a Number is Prime or not.
+input = 5
+output = Prime
+
+input = 21
+output = Not Prime
+*/
+//======================
+import java.util.*;
+
+/*
+public class primeday2 {
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int c=0;
+        for(int i=1;i<=a;i++){
+            if(a%i==0){
+                c++;
+            }
+        }
+        if(c==2){
+            System.out.println("Prime");
+        }else{
+            System.out.println("Not a Prime");
+        }
+        sc.close();
+    }
+}
+*/
+//====================
+/*1) Convert Integer into Binary value
+input = 4      output = 100
+input = 8      output = 1000
+input = 10    output = 1010
+input = 3      output = 11
+*/
+//=====================
+/*
+public class primeday2 {
+    public static void main(String[] args) {
+        int[] inputs = {4, 8, 10, 3};
+
+        for (int num : inputs) {
+            String binary = Integer.toBinaryString(num);
+            System.out.println("Input = " + num + "   Output = " + binary);
+        }
+        sc.close();
+    }
+}
+*/
+
+//OR
+
+/* 
+public class primeday2 {
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        String c="";
+        while(a>0){
+            c=a%2+c;
+            a/=2;
+        }
+        System.out.println(c);
+        sc.close();
+    }
+}
+
+*/
+
+/* 
+2) Convert binary into Integer
+input = 100      output = 4
+input = 1000     output = 8
+input = 1010     output = 10
+input = 11       output = 3
+*/
+//=================
+/* 
+
+public class primeday2 {
+    public static void main(String[] args) {
+        
+        String[] binaryInput ={"100", "1000", "1010","11"}; 
+        for (String num : binaryInput) {
+            int decimalValue = Integer.parseInt(num, 2);
+            System.out.println("Binary Input = " + num + "   Decimal Output = " + decimalValue);
+        }
+       
+    }
+}
+*/    
+
+//OR
+
+/* 
+public class primeday2 {
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int c=0;
+        int n=0;
+        while(a>0){
+            int s=a%10;
+            c+=s*Math.pow(2,n);
+            a/=10;
+            n++;
+        }
+        
+        System.out.println(c);
+        sc.close();
+    }
+}
+    */
+
+//===================================================
+
+//Medium Questions
+//===============================================
+/*
+1) Print all Prime Numbers between the range
+
+Input: start = 1, end = 10
+Output: 2 3 5 7
+
+Input : start = 10, end = 20
+Output : 11 13 17 19
+*/
+//==============================
+/*
+public class primeday2 {
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Start:");
+        int a=sc.nextInt();
+        System.out.println("End:");
+        int b=sc.nextInt();
+        System.out.println();
+        for(int i=a;i<=b;i++){
+            int c=0;
+            for(int j=1;j<=i;j++){
+                if(i%j==0){
+                    c++;
+                }
+            }
+            if(c==2){
+                System.out.print(i+" ");
+            }
+            sc.close();
+        }
+    }
+}
+*/
+//===========================================
+/*
+2) Print nth Prime Number
+	input = 5
+	output = 11
+
+	input = 7
+	output = 17
+*/
+//============================================
+
+public class primeday2{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int s=0;
+        for(int i=0;i<=999;i++){
+            int c=0;
+            for(int j=1;j<=i;j++){
+                if(i%j==0){
+                    c++;
+                }
+            }
+            if(c==2){
+               s++;
+            }
+            if(s==a){
+                System.out.println(i);
+                break;
+            }
+        }
+        sc.close();
+    }
+}
+
+//============================================
+/*
+3)Print all 3 digit Armstrong number
+*/
+//==========================================
+/* 
+public class primeday2 {
+    public static void main(String[] args) {
+        System.out.println("3-digit Armstrong numbers are:");
+
+        for (int num = 100; num <= 999; num++) {
+            int sum = 0, temp = num;
+
+            while (temp > 0) {
+                int digit = temp % 10;
+                sum += digit * digit * digit;
+                temp /= 10;
+            }
+
+            if (sum == num) {
+                System.out.println(num);
+            }
+        }
+    }
+}
+*/
+
+//==========================================
+/*
+4) Return a single digit of sum of number
+	input = 657
+	output = 9
+
+	input = 87
+	output = 6
+*/
+
+//=================================================
+/* 
+public class primeday2{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a num: ");
+        int n=sc.nextInt();
+        int s=0;
+        while(n>0){
+            int r=n%10;
+            s+=r;
+            n/=10;
+        }
+        int c=0;
+        while(s>0){
+            int r=s%10;
+            c+=r;
+            s/=10;
+        }
+        System.out.println(c);
+        sc.close();
+    }
+}
+*/
